@@ -1,1 +1,2 @@
 0846. ✨ feat: implement quiz timer feature
+0557. 🔧 refactor: clean up auth middleware

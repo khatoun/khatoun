@@ -23,3 +23,4 @@
 0363. 📚 docs: clarify environment setup
 0445. 📚 docs: improve code comments in utils
 0148. 🔧 refactor: organize models into subfolders
+0778. 📚 docs: write FAQ section

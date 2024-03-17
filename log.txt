@@ -28,3 +28,4 @@
 0034. 📚 docs: improve code comments in utils
 0488. ♻️ chore: add GitHub actions badge
 0728. 🔧 refactor: split large controller into smaller functions
+0645. 🐛 fix: resolve issue with date parsing

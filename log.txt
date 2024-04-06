@@ -34,3 +34,4 @@
 0698. 🐛 fix: handle 500 error in quiz API
 0618. ✨ feat: support email verification
 0767. 🔧 refactor: remove redundant code blocks
+0083. 🎨 style: reformat files with black

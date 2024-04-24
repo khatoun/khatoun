@@ -39,3 +39,4 @@
 0339. 📚 docs: update README with setup steps
 0265. 🎨 style: reformat files with black
 0094. 📚 docs: document token refresh logic
+0818. 🔧 refactor: remove redundant code blocks

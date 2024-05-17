@@ -41,3 +41,4 @@
 0094. 📚 docs: document token refresh logic
 0818. 🔧 refactor: remove redundant code blocks
 0242. ♻️ chore: clean up unused files
+0826. 📚 docs: clarify environment setup

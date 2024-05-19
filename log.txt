@@ -43,3 +43,4 @@
 0242. ♻️ chore: clean up unused files
 0826. 📚 docs: clarify environment setup
 0570. 🎨 style: apply consistent indentation
+0715. ✨ feat: create admin dashboard

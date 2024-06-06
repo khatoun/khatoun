@@ -45,3 +45,4 @@
 0570. 🎨 style: apply consistent indentation
 0715. ✨ feat: create admin dashboard
 0637. 🎨 style: apply consistent indentation
+0607. 🐛 fix: prevent crash on empty input

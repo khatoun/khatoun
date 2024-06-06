@@ -47,3 +47,4 @@
 0637. 🎨 style: apply consistent indentation
 0607. 🐛 fix: prevent crash on empty input
 0682. ♻️ chore: rename env.example
+0077. ♻️ chore: rename env.example

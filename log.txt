@@ -48,3 +48,4 @@
 0607. 🐛 fix: prevent crash on empty input
 0682. ♻️ chore: rename env.example
 0077. ♻️ chore: rename env.example
+0945. ♻️ chore: add GitHub actions badge

@@ -51,3 +51,4 @@
 0945. ♻️ chore: add GitHub actions badge
 0123. ✨ feat: implement quiz timer feature
 0460. 📚 docs: write FAQ section
+0428. 🐛 fix: fix null pointer exception on login

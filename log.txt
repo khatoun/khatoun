@@ -53,3 +53,4 @@
 0460. 📚 docs: write FAQ section
 0428. 🐛 fix: fix null pointer exception on login
 0400. 🐛 fix: fix null pointer exception on login
+0833. ✨ feat: add user authentication

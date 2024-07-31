@@ -61,3 +61,4 @@
 0070. ✨ feat: implement quiz timer feature
 0435. ✅ test: add unit test for quiz service
 0472. 🐛 fix: fix null pointer exception on login
+0500. ✅ test: add integration test for /submit endpoint

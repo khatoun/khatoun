@@ -74,3 +74,4 @@
 0893. 🐛 fix: handle 500 error in quiz API
 0128. ♻️ chore: rename env.example
 0373. 📚 docs: document token refresh logic
+0650. ✅ test: add unit test for quiz service

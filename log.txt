@@ -82,3 +82,4 @@
 0080. ✨ feat: support email verification
 0787. ♻️ chore: rename env.example
 0858. ♻️ chore: clean up unused files
+0227. ✅ test: test user registration edge cases

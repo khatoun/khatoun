@@ -83,3 +83,4 @@
 0787. ♻️ chore: rename env.example
 0858. ♻️ chore: clean up unused files
 0227. ✅ test: test user registration edge cases
+0816. 🔧 refactor: organize models into subfolders

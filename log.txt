@@ -84,3 +84,4 @@
 0858. ♻️ chore: clean up unused files
 0227. ✅ test: test user registration edge cases
 0816. 🔧 refactor: organize models into subfolders
+0478. 🐛 fix: resolve issue with date parsing

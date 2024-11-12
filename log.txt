@@ -89,3 +89,4 @@
 0323. 📚 docs: clarify environment setup
 0412. ✅ test: increase coverage on auth module
 0712. 🎨 style: apply consistent indentation
+0886. ♻️ chore: clean up unused files

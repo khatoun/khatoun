@@ -90,3 +90,4 @@
 0412. ✅ test: increase coverage on auth module
 0712. 🎨 style: apply consistent indentation
 0886. ♻️ chore: clean up unused files
+0008. 🚀 perf: reduce image load time

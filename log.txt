@@ -93,3 +93,4 @@
 0008. 🚀 perf: reduce image load time
 0455. ♻️ chore: clean up unused files
 0494. 🎨 style: rename variables for clarity
+0913. 🚀 perf: optimize database query for quiz results

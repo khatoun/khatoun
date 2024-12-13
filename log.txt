@@ -97,3 +97,4 @@
 0588. 🔧 refactor: organize models into subfolders
 0131. 📚 docs: write FAQ section
 0591. ♻️ chore: clean up unused files
+0535. 📚 docs: write FAQ section

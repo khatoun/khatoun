@@ -99,3 +99,4 @@
 0591. ♻️ chore: clean up unused files
 0535. 📚 docs: write FAQ section
 0850. ♻️ chore: rename env.example
+0723. 🔧 refactor: remove redundant code blocks

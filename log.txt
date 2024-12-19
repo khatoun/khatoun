@@ -100,3 +100,4 @@
 0535. 📚 docs: write FAQ section
 0850. ♻️ chore: rename env.example
 0723. 🔧 refactor: remove redundant code blocks
+0235. 🐛 fix: fix null pointer exception on login

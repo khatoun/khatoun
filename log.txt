@@ -101,3 +101,4 @@
 0850. ♻️ chore: rename env.example
 0723. 🔧 refactor: remove redundant code blocks
 0235. 🐛 fix: fix null pointer exception on login
+0003. ✅ test: increase coverage on auth module

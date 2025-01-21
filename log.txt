@@ -103,3 +103,4 @@
 0235. 🐛 fix: fix null pointer exception on login
 0003. ✅ test: increase coverage on auth module
 0828. ♻️ chore: add GitHub actions badge
+0807. 🔧 refactor: remove redundant code blocks

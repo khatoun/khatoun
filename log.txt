@@ -104,3 +104,4 @@
 0003. ✅ test: increase coverage on auth module
 0828. ♻️ chore: add GitHub actions badge
 0807. 🔧 refactor: remove redundant code blocks
+0160. ♻️ chore: bump dependencies

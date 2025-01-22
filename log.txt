@@ -105,3 +105,4 @@
 0828. ♻️ chore: add GitHub actions badge
 0807. 🔧 refactor: remove redundant code blocks
 0160. ♻️ chore: bump dependencies
+0937. 🐛 fix: handle 500 error in quiz API

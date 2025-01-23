@@ -106,3 +106,4 @@
 0807. 🔧 refactor: remove redundant code blocks
 0160. ♻️ chore: bump dependencies
 0937. 🐛 fix: handle 500 error in quiz API
+0741. 🎨 style: apply consistent indentation

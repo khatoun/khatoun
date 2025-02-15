@@ -113,3 +113,4 @@
 0438. ♻️ chore: bump dependencies
 0005. ✅ test: add unit test for quiz service
 0328. 🐛 fix: resolve issue with date parsing
+0772. 🐛 fix: fix null pointer exception on login

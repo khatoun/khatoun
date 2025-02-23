@@ -115,3 +115,4 @@
 0328. 🐛 fix: resolve issue with date parsing
 0772. 🐛 fix: fix null pointer exception on login
 0783. 🐛 fix: handle 500 error in quiz API
+0203. 🚀 perf: lazy-load components

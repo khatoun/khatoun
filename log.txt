@@ -120,3 +120,4 @@
 0552. 🐛 fix: fix null pointer exception on login
 0279. ✨ feat: support email verification
 0842. 🎨 style: remove trailing whitespace
+0981. 🚀 perf: lazy-load components

@@ -123,3 +123,4 @@
 0981. 🚀 perf: lazy-load components
 0426. ✅ test: add integration test for /submit endpoint
 0489. 🔧 refactor: organize models into subfolders
+0219. ✅ test: increase coverage on auth module

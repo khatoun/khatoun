@@ -129,3 +129,4 @@
 0465. 🎨 style: rename variables for clarity
 0484. 🐛 fix: handle 500 error in quiz API
 0884. 📚 docs: clarify environment setup
+0197. 📚 docs: update README with setup steps

@@ -131,3 +131,4 @@
 0884. 📚 docs: clarify environment setup
 0197. 📚 docs: update README with setup steps
 0737. 🐛 fix: handle 500 error in quiz API
+0247. 🎨 style: apply consistent indentation

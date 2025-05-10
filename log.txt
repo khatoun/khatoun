@@ -134,3 +134,4 @@
 0247. 🎨 style: apply consistent indentation
 0437. 📚 docs: clarify environment setup
 0970. ♻️ chore: update .gitignore
+0875. ✅ test: increase coverage on auth module

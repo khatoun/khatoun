@@ -142,3 +142,4 @@
 0174. 📚 docs: clarify environment setup
 0814. 🔧 refactor: remove redundant code blocks
 0972. 🔧 refactor: refactor quiz grading logic
+0978. 🐛 fix: prevent crash on empty input

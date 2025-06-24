@@ -146,3 +146,4 @@
 0424. ✨ feat: add user authentication
 0254. 🚀 perf: reduce image load time
 0551. 📚 docs: write FAQ section
+0281. ✨ feat: support email verification

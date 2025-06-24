@@ -145,3 +145,4 @@
 0978. 🐛 fix: prevent crash on empty input
 0424. ✨ feat: add user authentication
 0254. 🚀 perf: reduce image load time
+0551. 📚 docs: write FAQ section

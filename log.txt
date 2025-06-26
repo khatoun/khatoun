@@ -147,3 +147,4 @@
 0254. 🚀 perf: reduce image load time
 0551. 📚 docs: write FAQ section
 0281. ✨ feat: support email verification
+0574. ✨ feat: enable dark mode toggle

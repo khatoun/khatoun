@@ -149,3 +149,4 @@
 0281. ✨ feat: support email verification
 0574. ✨ feat: enable dark mode toggle
 0966. 📚 docs: improve code comments in utils
+0477. 🐛 fix: fix broken CSS in mobile view

@@ -162,3 +162,4 @@
 0631. ✨ feat: create admin dashboard
 0593. 🐛 fix: correct typo in registration form
 0093. ✅ test: add unit test for quiz service
+0116. ✨ feat: support email verification

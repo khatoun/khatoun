@@ -168,3 +168,4 @@
 0345. 📚 docs: document token refresh logic
 0257. 📚 docs: clarify environment setup
 0662. ♻️ chore: clean up unused files
+0848. 📚 docs: update README with setup steps

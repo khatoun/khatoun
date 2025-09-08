@@ -172,3 +172,4 @@
 0733. 🐛 fix: fix null pointer exception on login
 0606. 📚 docs: improve code comments in utils
 0384. 📚 docs: clarify environment setup
+0205. 📚 docs: update README with setup steps

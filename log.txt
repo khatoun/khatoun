@@ -173,3 +173,4 @@
 0606. 📚 docs: improve code comments in utils
 0384. 📚 docs: clarify environment setup
 0205. 📚 docs: update README with setup steps
+0687. 🎨 style: remove trailing whitespace

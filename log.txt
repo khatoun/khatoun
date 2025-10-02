@@ -176,3 +176,4 @@
 0687. 🎨 style: remove trailing whitespace
 0067. 🔧 refactor: remove redundant code blocks
 0200. 🐛 fix: handle 500 error in quiz API
+0287. 📚 docs: write FAQ section

@@ -178,3 +178,4 @@
 0200. 🐛 fix: handle 500 error in quiz API
 0287. 📚 docs: write FAQ section
 0084. 🐛 fix: handle 500 error in quiz API
+0915. 🚀 perf: cache repeated calculations

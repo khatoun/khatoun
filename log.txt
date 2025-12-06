@@ -193,3 +193,4 @@
 0119. 📚 docs: improve code comments in utils
 0490. ✨ feat: create admin dashboard
 0843. 📚 docs: document token refresh logic
+0564. 📚 docs: clarify environment setup

@@ -194,3 +194,4 @@
 0490. ✨ feat: create admin dashboard
 0843. 📚 docs: document token refresh logic
 0564. 📚 docs: clarify environment setup
+0780. 📚 docs: add API usage examples

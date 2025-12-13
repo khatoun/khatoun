@@ -196,3 +196,4 @@
 0564. 📚 docs: clarify environment setup
 0780. 📚 docs: add API usage examples
 0746. ♻️ chore: add GitHub actions badge
+0218. 🔧 refactor: clean up auth middleware

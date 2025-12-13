@@ -195,3 +195,4 @@
 0843. 📚 docs: document token refresh logic
 0564. 📚 docs: clarify environment setup
 0780. 📚 docs: add API usage examples
+0746. ♻️ chore: add GitHub actions badge
